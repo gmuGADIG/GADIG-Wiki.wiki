@@ -5,6 +5,7 @@
 * [Desktop Plus](https://desktop-plus.org/)<sub> - Our recommended Git client for Windows, Linux, and MacOS</sub>
 
 ## Docs and Tutorials
+* [Godot Docs](https://docs.godotengine.org/en/stable/)<sub> - This is all also built into the editor if you control-click any built-in function or variable</sub>
 * [GDScript Reference](https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_basics.html)<sub> - Loads of examples of how to format your code in Godot</sub>
 * [Github Desktop: Creating your first repository](https://docs.github.com/en/desktop/overview/creating-your-first-repository-using-github-desktop)<sub> - An overview of how to use Github Desktop, and Desktop Plus by extension</sub>
 * [Accessing Things](https://theduriel.github.io/Godot/Accessing-Things)<sub> - Cheat sheet flowchart for getting nodes to talk to each other in Godot</sub>
