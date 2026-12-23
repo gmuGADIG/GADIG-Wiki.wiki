@@ -10,6 +10,7 @@
 * [Github Desktop: Creating your first repository](https://docs.github.com/en/desktop/overview/creating-your-first-repository-using-github-desktop)<sub> - An overview of how to use Github Desktop, and Desktop Plus by extension</sub>
 * [Accessing Things](https://theduriel.github.io/Godot/Accessing-Things)<sub> - Cheat sheet flowchart for getting nodes to talk to each other in Godot</sub>
 * [Controls & UI Guide](https://qaqelol.itch.io/gui)<sub> - Learn how menus are made in Godot</sub>
+* [GDQuest Interactive Godot Tour](https://www.gdquest.com/library/gdtour_get_to_know_godot_editor/)<sub> - Learn Godot inside the engine itself</sub>
 * [Brackeys Godot Tutorial](https://www.youtube.com/watch?v=LOhfqjmasi0)<sub> - A nice hour-long guided tour of a huge chunk of Godot's features</sub>
 * [Dangit, Git!?!](https://dangitgit.com/en)<sub> - Common scenarios of accidentally breaking something through your Git client and how to quickly fix them in the command line</sub>
 
